@@ -13,11 +13,12 @@ Content and code are licensed separately. See [CONTENT-LICENSE.md](CONTENT-LICEN
 
 This is a lightweight static website built with HTML, CSS, and vanilla JavaScript. It has no framework, package manager, database, or build step.
 
-- `index.html` is the main portfolio, with sections for selected work, writing, longer projects, and a short biography.
+- `index.html` is the main portfolio, with three readable pieces up front, then writing, selected work, longer projects, and a short biography.
 - `work.html` provides dedicated work pages, selected by a query parameter (for example, `work.html?work=diamond-sutra`).
 - The English/Spanish toggle switches the site's bilingual interface and available descriptions.
 - Most work titles open an in-page dialog. Some dialogs show a project description; others load selected published texts from the public Blogger feed.
 - “Dharma of Ordinary Things” is a curated collection. The exact Blogger post titles included in it are listed in the `miniSutras` array in `index.html`.
+- The three front-page pieces are listed in the `startHere` array in `index.html` and are loaded from the blog by exact post title.
 - “No Mountain” has a dedicated description and links to its English and Spanish editions on Amazon. Its cover images are referenced at `images/books/no-mountain-en.png` and `images/books/no-mountain-es.png`.
 
 The portfolio is intentionally selective rather than a complete archive. Work status and language availability are stated on the page. The Blogger site remains the chronological archive for earlier posts.
