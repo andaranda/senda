@@ -26,6 +26,7 @@
     .about-grid{display:grid;grid-template-columns:200px 1fr;gap:40px}.about-copy{max-width:720px}.about-copy p{font:1.15rem/1.75 var(--serif);margin:0 0 18px}.about-copy .smallcopy{font: .92rem/1.7 var(--sans);color:var(--muted)}.bio-note{font: .94rem/1.75 var(--sans)!important;color:var(--muted)}
     .footer{padding:32px 0 42px;display:flex;justify-content:space-between;gap:24px;color:var(--muted);font-size:.78rem}.footer a{text-decoration:none}
     .reads{display:grid;gap:16px}.read{background:var(--soft);padding:clamp(22px,4vw,36px)}.read .meta{font-size:.69rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}.read h3{font:400 1.7rem/1.2 var(--serif);margin:0 0 16px}.read-text{max-width:680px}.read-text.clamped{max-height:15em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}.read-more{margin-top:14px;border:0;border-bottom:1px solid var(--accent);background:none;padding:0 0 4px;color:var(--accent);font:600 .84rem var(--sans);cursor:pointer}
+    .pieces{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.pieces li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;padding:14px 0;border-bottom:1px solid var(--line)}.pieces button{border:0;background:none;padding:0;margin-right:18px;font:1.2rem/1.4 var(--serif);color:var(--ink);text-align:left;cursor:pointer}.pieces button:hover{color:var(--accent)}.pieces small{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.filters{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:18px;font-size:.82rem;color:var(--muted)}.filters select{font:inherit;border:1px solid var(--line);border-radius:999px;background:var(--paper);padding:5px 10px;margin-left:6px}
     [hidden]{display:none!important}
     @media(max-width:800px){.nav{align-items:flex-start;padding:16px 0}.navright{gap:14px}.navlinks{gap:13px;flex-wrap:wrap;justify-content:flex-end}.hero{padding:74px 0 64px;grid-template-columns:1fr;gap:35px}.hero-side{max-width:520px}.section-head,.about-grid{grid-template-columns:1fr;gap:12px}.section-head{margin-bottom:25px}.projects{grid-template-columns:1fr}.project{min-height:0}.work{min-height:220px}}
     @media(max-width:540px){.wrap{width:min(100% - 32px,1120px)}.nav{flex-wrap:wrap;gap:12px}.brand{font-size:1.15rem}.navright{width:100%;justify-content:space-between;align-items:center}.navlinks{gap:14px}.navlinks a{font-size:.77rem}.hero{padding:58px 0 52px}.hero h1{font-size:clamp(3.25rem,17vw,5.2rem)}.hero .intro{font-size:1.05rem}.work-grid{grid-template-columns:1fr}.work{min-height:0;padding:24px}.work .meta{margin-bottom:15px}section{padding:56px 0}.footer{flex-direction:column;gap:8px}}
@@ -38,8 +39,9 @@
       <a class="brand" href="#home">Senda de Palabras<small data-en="Writing · Translation" data-es="Escritura · Traducción">Writing · Translation · Texts</small></a>
       <div class="navright">
         <nav class="navlinks" aria-label="Main navigation">
+          <a href="#threads" data-en="Threads" data-es="Hilos">Threads</a>
           <a href="#writing" data-en="Writing" data-es="Escritura">Writing</a>
-          <a href="#translations" data-en="Translations" data-es="Traducciones">Translations</a>
+          <a href="#index" data-en="Index" data-es="Índice">Index</a>
           <a href="#projects" data-en="Projects" data-es="Proyectos">Projects</a>
           <a href="#about" data-en="About" data-es="Acerca de">About</a>
           <a href="https://senda-de-palabras.blogspot.com/" target="_blank" rel="noreferrer" data-en="Blog ↗" data-es="Blog ↗">Blog ↗</a>
@@ -70,9 +72,17 @@
         <div class="reads" id="reads"></div>
       </section>
 
+      <section id="threads">
+        <div class="section-head">
+          <div class="section-kicker" data-en="02 / Threads" data-es="02 / Hilos">02 / Threads</div>
+          <div><h2 data-en="Words that hold many things" data-es="Palabras que guardan muchas cosas">Words that hold many things</h2></div>
+        </div>
+        <ul class="pieces" id="thread"></ul>
+      </section>
+
       <section id="writing">
         <div class="section-head">
-          <div class="section-kicker" data-en="02 / Writing" data-es="02 / Escritura">02 / Writing</div>
+          <div class="section-kicker" data-en="03 / Writing" data-es="03 / Escritura">03 / Writing</div>
           <div><h2 data-en="Reflection, experiment, and story." data-es="Reflexión, experimento y relato.">Reflection, experiment, and story.</h2>
           <p data-en="Alongside translation, this work explores how inherited ideas meet contemporary life through essays, poetry, and imaginative writing." data-es="Junto a la traducción, estos textos exploran cómo las ideas heredadas se encuentran con la vida contemporánea mediante ensayos, poesía y escritura imaginativa.">Alongside translation, this work explores how inherited ideas meet contemporary life through essays, poetry, and imaginative writing.</p></div>
         </div>
@@ -95,61 +105,21 @@
         </div>
       </section>
 
-      <section id="translations">
+      <section id="index">
         <div class="section-head">
-          <div class="section-kicker" data-en="03 / Selected work" data-es="03 / Obras seleccionadas">03 / Selected work</div>
-          <div><h2 data-en="Texts, translations, and ways of reading." data-es="Textos, traducciones y maneras de leer.">Texts, translations, and ways of reading.</h2>
-          <p data-en="A selection across translation, reflection, and literary practice. Each work is presented with its context and status." data-es="Una selección de traducción, reflexión y práctica literaria. Cada obra se presenta con su contexto y estado de elaboración.">A selection across translation, reflection, and literary practice. Each work is presented with its context and status.</p></div>
+          <div class="section-kicker" data-en="04 / Index" data-es="04 / Índice">04 / Index</div>
+          <div><h2 data-en="All pieces." data-es="Todos los textos.">All pieces.</h2></div>
         </div>
-        <div class="work-grid">
-          <article class="work">
-            <div class="meta" data-en="Translation · Buddhist text" data-es="Traducción · Texto budista">Translation · Buddhist text</div>
-            <h3 data-en="The Diamond Sutra" data-es="El Sutra del Diamante">The Diamond Sutra</h3>
-            <p data-en="A Spanish translation based on the Chinese text associated with Kumārajīva, attentive to the sutra’s direct language and productive ambiguities." data-es="Una traducción al español basada en el texto chino asociado con Kumārajīva, atenta al lenguaje directo del sutra y a sus ambigüedades fecundas.">A Spanish translation based on the Chinese text associated with Kumārajīva, attentive to the sutra’s direct language and productive ambiguities.</p>
-            <p class="availability" data-en="Spanish" data-es="Español">Spanish</p>
-            <span class="status" data-en="Published on the blog · Editorial work ongoing" data-es="Publicado en el blog · En revisión editorial">Published on the blog · Editorial work ongoing</span>
-          <a class="work-open" href="work.html?work=diamond-sutra" data-en="View work ↗" data-es="Ver obra ↗">View work ↗</a></article>
-          <article class="work">
-            <div class="meta" data-en="Translation · Classical Chinese" data-es="Traducción · Chino clásico">Translation · Classical Chinese</div>
-            <h3 data-en="After Writing a Poem" data-es="Después de escribir un poema">After Writing a Poem</h3>
-            <p data-en="A translation and close reading of a short poem by Jia Dao, exploring how a few lines can hold the labor and uncertainty of writing." data-es="Traducción y lectura atenta de un poema breve de Jia Dao, sobre cómo unos pocos versos pueden contener el trabajo y la incertidumbre de escribir.">A translation and close reading of a short poem by Jia Dao, exploring how a few lines can hold the labor and uncertainty of writing.</p>
-            <p class="availability" data-en="Spanish" data-es="Español">Spanish</p>
-            <span class="status" data-en="Translation · Revision possible" data-es="Traducción · Sujeta a revisión">Translation · Revision possible</span>
-          <a class="work-open" href="work.html?work=after-writing-a-poem" data-en="View work ↗" data-es="Ver obra ↗">View work ↗</a></article>
-          <article class="work">
-            <div class="meta" data-en="Translation · Classical Chinese" data-es="Traducción · Chino clásico">Translation · Classical Chinese</div>
-            <h3 data-en="The Great Learning (Daxue)" data-es="El Gran Saber (Daxue)">The Great Learning (Daxue)</h3>
-            <p data-en="An English translation and study of the Confucian classic 大學, published alongside a separate essay on the process of translation." data-es="Una traducción al inglés y estudio del clásico confuciano 大學, publicado junto con un ensayo independiente sobre el proceso de traducción.">An English translation and study of the Confucian classic 大學, published alongside a separate essay on the process of translation.</p>
-            <p class="availability" data-en="English" data-es="Inglés">English</p>
-            <span class="status" data-en="Translation" data-es="Traducción">Translation</span>
-          </article>
-          <article class="work">
-            <div class="meta" data-en="Translation studies · Essay" data-es="Estudios de traducción · Ensayo">Translation studies · Essay</div>
-            <h3 data-en="Translating the Daxue" data-es="Traducir el Daxue">Translating the Daxue</h3>
-            <p data-en="An essay on translating a classical Chinese text, developed from work in the DRBU Translation Certificate Program and presented at the Spring 2026 Student Symposium." data-es="Un ensayo sobre la traducción de un texto chino clásico, desarrollado a partir del trabajo en el programa de certificado de traducción de DRBU y presentado en el simposio estudiantil de primavera de 2026.">An essay on translating a classical Chinese text, developed from work in the DRBU Translation Certificate Program and presented at the Spring 2026 Student Symposium.</p>
-            <p class="availability" data-en="English" data-es="Inglés">English</p>
-            <span class="status" data-en="Essay" data-es="Ensayo">Essay</span>
-          </article>
-          <article class="work">
-            <div class="meta" data-en="Translation studies · Essay" data-es="Estudios de traducción · Ensayo">Translation studies · Essay</div>
-            <h3>Pattern, not Rhyme</h3>
-            <p data-en="A reflection on the choices involved in translating poetic form, sound, and meaning across languages." data-es="Una reflexión sobre las decisiones que implica traducir la forma poética, el sonido y el sentido entre lenguas.">A reflection on the choices involved in translating poetic form, sound, and meaning across languages.</p>
-            <p class="availability" data-en="English only" data-es="Solo en inglés">English only</p>
-            <span class="status" data-en="Blog essay" data-es="Ensayo del blog">Blog essay</span>
-          <a class="work-open" href="work.html?work=pattern-not-rhyme" data-en="View work ↗" data-es="Ver obra ↗">View work ↗</a></article>
-          <article class="work">
-            <div class="meta" data-en="Essay · Buddhist thought" data-es="Ensayo · Pensamiento budista">Essay · Buddhist thought</div>
-            <h3 data-en="What Is Dharma?" data-es="¿Qué es Dharma?">What Is Dharma?</h3>
-            <p data-en="A bilingual introduction to a word whose meanings shift across Buddhist teaching, practice, and ordinary use." data-es="Una introducción bilingüe a una palabra cuyos sentidos cambian entre las enseñanzas budistas, la práctica y el uso cotidiano.">A bilingual introduction to a word whose meanings shift across Buddhist teaching, practice, and ordinary use.</p>
-            <p class="availability" data-en="English · Spanish" data-es="Inglés · Español">English · Spanish</p>
-            <span class="status" data-en="Bilingual essay" data-es="Ensayo bilingüe">Bilingual essay</span>
-          <a class="work-open" href="work.html?work=what-is-dharma" data-en="View work ↗" data-es="Ver obra ↗">View work ↗</a></article>
+        <div class="filters">
+          <label><span data-en="Language" data-es="Lengua">Language</span> <select id="f-lang"></select></label>
+          <label><span data-en="Form" data-es="Forma">Form</span> <select id="f-form"></select></label>
         </div>
+        <ul class="pieces" id="all"></ul>
       </section>
 
       <section id="projects">
         <div class="section-head">
-          <div class="section-kicker" data-en="04 / Longer projects" data-es="04 / Proyectos extensos">04 / Longer projects</div>
+          <div class="section-kicker" data-en="05 / Longer projects" data-es="05 / Proyectos extensos">05 / Longer projects</div>
           <div><h2 data-en="Work in progress." data-es="Obras en desarrollo.">Work in progress.</h2>
           <p data-en="Some projects take the form of books, sustained translation work, or experiments that need room to develop before they are ready to be shared in full." data-es="Algunos proyectos toman la forma de libros, trabajos de traducción prolongados o experimentos que necesitan espacio para desarrollarse antes de compartirse íntegramente.">Some projects take the form of books, sustained translation work, or experiments that need room to develop before they are ready to be shared in full.</p></div>
         </div>
@@ -164,7 +134,7 @@
 
       <section id="about">
         <div class="about-grid">
-          <div class="section-kicker" data-en="05 / About" data-es="05 / Acerca de">05 / About</div>
+          <div class="section-kicker" data-en="06 / About" data-es="06 / Acerca de">06 / About</div>
           <div class="about-copy">
             <h2 style="font:400 clamp(2rem,4vw,3.4rem)/1.08 var(--serif);letter-spacing:-.045em;margin:0 0 24px" data-en="Reading across languages and traditions." data-es="Leer entre lenguas y tradiciones.">Reading across languages and traditions.</h2>
             <p data-en="Vayu Navikarana is a Buddhist student and translator working with Buddhist texts and classical Chinese literature. The work moves between translation, close reading, essays, and creative writing." data-es="Vayu Navikarana es estudiante de budismo y traductor de textos budistas y literatura china clásica. Su trabajo abarca la traducción, la lectura atenta, el ensayo y la escritura creativa.">Vayu Navikarana is a Buddhist student and translator working with Buddhist texts and classical Chinese literature. The work moves between translation, close reading, essays, and creative writing.</p>
@@ -210,6 +180,7 @@
         button.setAttribute('aria-label', language === 'en' ? 'Switch to Spanish' : 'Cambiar a inglés');
         if (dialog.open && activeCard) openCard(activeCard, false);
         renderStartHere();
+        renderPieces();
       };
       const textGroups = {
         'The Diamond Sutra': ['El Sutra del Diamante'], 'El Sutra del Diamante': ['El Sutra del Diamante'],
@@ -301,6 +272,41 @@
           });
         }).catch(()=>{});
       }
+      // Every public piece: its form and, for each language it exists in, its own title (the exact blog post title).
+      const pieces=[
+        {form:'translation',titles:{es:'El Sutra del Diamante'},thread:true},
+        {form:'word',titles:{en:'What is dharma?',es:'¿Qué es Dharma?'},thread:true},
+        {form:'original',titles:{en:'The Sutra of the Coffee Cup',es:'El Sutra de la Taza de Café'}},
+        {form:'original',titles:{es:'La Pizza Perfecta'}},
+        {form:'original',titles:{en:'The Chocolate Bite'}},
+        {form:'original',titles:{es:'El Sutra de los Chilaquiles'}},
+        {form:'translation',titles:{es:'題詩後, Después de escribir un poema'}},
+        {form:'translation',titles:{en:'The Great Learning (Daxue, 大學)',es:'El Gran Aprendizaje (Daxue, 大學)'}},
+        {form:'drbu',titles:{en:'Translating the Daxue'}},
+        {form:'drbu',titles:{en:'Pattern, not Rhyme'}}
+      ];
+      const forms={translation:{en:'Translation',es:'Traducción'},word:{en:'Word piece',es:'Pieza sobre una palabra'},original:{en:'Original writing',es:'Escritura original'},drbu:{en:'DRBU essay',es:'Ensayo de DRBU'}};
+      const langNames={en:{en:'English',es:'Inglés'},es:{en:'Spanish',es:'Español'}};
+      function pieceRow(piece){
+        const links=Object.entries(piece.titles).map(([code,title])=>'<button type="button" lang="'+code+'" data-title="'+title+'">'+title+'</button>').join('');
+        return '<li><div>'+links+'</div><small>'+forms[piece.form][language]+' · '+Object.keys(piece.titles).map(c=>langNames[c][language]).join(' / ')+'</small></li>';
+      }
+      function openPiece(title){
+        activeCard=null;
+        dialogContent.innerHTML='<h2 id="dialog-title">'+title+'</h2><div class="dialog-body"><p>…</p></div><a class="dialog-link" href="https://senda-de-palabras.blogspot.com/" target="_blank" rel="noreferrer">Blog ↗</a>';
+        dialog.showModal();
+        const body=dialogContent.querySelector('.dialog-body'),lang=language;
+        loadBlogFeed().then(entries=>{body.innerHTML=renderSourceText(entries,[title],lang);}).catch(()=>{body.innerHTML='<p>'+(lang==='en'?'The text could not be loaded from the blog right now.':'No se pudo cargar el texto del blog en este momento.')+'</p>';});
+      }
+      function renderPieces(){
+        const fl=document.getElementById('f-lang'),ff=document.getElementById('f-form'),all=language==='en'?'All':'Todas';
+        const fill=(select,names)=>{const value=select.value;select.innerHTML='<option value="">'+all+'</option>'+Object.entries(names).map(([k,n])=>'<option value="'+k+'">'+n[language]+'</option>').join('');select.value=value;};
+        fill(fl,langNames);fill(ff,forms);
+        document.getElementById('thread').innerHTML=pieces.filter(p=>p.thread).map(pieceRow).join('');
+        document.getElementById('all').innerHTML=pieces.filter(p=>(!fl.value||p.titles[fl.value])&&(!ff.value||p.form===ff.value)).map(pieceRow).join('');
+      }
+      ['f-lang','f-form'].forEach(id=>document.getElementById(id).addEventListener('change',renderPieces));
+      ['thread','all'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('button[data-title]');if(b)openPiece(b.dataset.title);}));
       function openCard(card,show=true) {
         activeCard=card;
         const title=card.querySelector('h3'),meta=card.querySelector('.meta'),summary=card.querySelector('p:not(.availability)'),status=card.querySelector('.status'),availability=card.querySelector('.availability');
